@@ -1,0 +1,18 @@
+services:
+  screenshot2fen:
+    build: .
+    container_name: screenshot2fen
+    ports:
+      - "8000:8000"
+    environment:
+      - YOLO_MODEL_PATH=/models/best.pt
+      - TF_MODEL_PATH=/models/tf13_merged_best.keras
+      - YOLO_CONF=0.25
+      - TOP_K=3
+      - ORIENTATION_DEFAULT=black
+      - LOW_MARGIN_THRESHOLD=0.08
+      - LOW_CONF_THRESHOLD=0.55
+    volumes:
+      - /home/hdx/code/notebooks/runs/detect/fen-yolo/chessboard_v1/weights/best.pt:/models/best.pt:ro
+      - /home/hdx/code/notebooks/chess-piece-data/tf13_merged_best.keras:/models/tf13_merged_best.keras:ro
+    restart: unless-stopped

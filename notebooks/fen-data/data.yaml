@@ -1,0 +1,12 @@
+names:
+- '0'
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: chessboard-detection-s0upx
+  url: https://universe.roboflow.com/steven-w2zd0/chessboard-detection-s0upx/dataset/1
+  version: 1
+  workspace: steven-w2zd0
+test: ../test/images
+train: ../train/images
+val: ../valid/images

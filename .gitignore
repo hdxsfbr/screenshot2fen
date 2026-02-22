@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Archives
+*.zip
+
+# Large model files (use Git LFS or download separately)
+*.keras
+*.pt
+*.h5
+*.onnx
+*.pb
+
+# Training data (too large for git)
+notebooks/chess-piece-data/data/
+notebooks/chess-piece-data/data_synth_v1/
+notebooks/chess-piece-data/data_synth_test/
+notebooks/chess-piece-data/tf13/
+notebooks/chess-piece-data/tf13_merged/
+notebooks/chess-piece-data/chesscom_pieces/
+notebooks/fen-data/train/
+notebooks/fen-data/test/
+notebooks/fen-data/valid/
+notebooks/fen-data/squares_out/
+notebooks/runs/
+
+# Sample screenshots (contain PII - provide your own)
+chess_screenshot_sample_*.png
+
+# Intermediate outputs
+board_crop*.png

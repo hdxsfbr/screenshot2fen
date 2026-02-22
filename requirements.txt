@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+ultralytics==8.3.49
+tensorflow-cpu==2.18.0
+pydantic==2.10.3
+pydantic-settings==2.7.0
+pytest==8.3.4
+httpx==0.28.1
